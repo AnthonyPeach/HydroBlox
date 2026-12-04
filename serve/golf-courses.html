@@ -93,6 +93,29 @@
 <section class="specs-hero"><div class="inner">
  <div class="section-label">Who We Serve</div>
  <h1>Fewer closure days. <em>Firmer turf.</em></h1><p>Subsurface drainage for fairways, greens, tees and practice areas.</p></div></section>
+<section class="page-section off ruled" id="calculator"><div class="inner">
+ <div class="section-label">Calculator</div><h2 class="serif-h2">What wet days <em>cost your course.</em></h2>
+ <p class="body-text" style="max-width:680px;margin-top:14px">Move the sliders to match your course. The total is what rain closures and drainage upkeep cost you in a year.</p>
+ <div class="calc">
+  <div class="calc-in">
+   <label><span class="cl">Rounds per year (capacity)<b id="g-rounds-v"></b></span><input type="range" id="g-rounds" min="5000" max="50000" step="1000" value="18000" aria-label="Rounds per year (capacity)"></label>
+   <label><span class="cl">Average green fee + cart<b id="g-fee-v"></b></span><input type="range" id="g-fee" min="25" max="250" step="5" value="75" aria-label="Average green fee + cart"></label>
+   <label><span class="cl">Closure days per year from rain<b id="g-days-v"></b></span><input type="range" id="g-days" min="5" max="80" step="1" value="28" aria-label="Closure days per year from rain"></label>
+   <label><span class="cl">Members<b id="g-members-v"></b></span><input type="range" id="g-members" min="0" max="1000" step="10" value="320" aria-label="Members"></label>
+   <label><span class="cl">Annual membership fee<b id="g-memfee-v"></b></span><input type="range" id="g-memfee" min="500" max="15000" step="250" value="3500" aria-label="Annual membership fee"></label>
+   <label><span class="cl">Members lost to closures each year<b id="g-attr-v"></b></span><input type="range" id="g-attr" min="0" max="20" step="1" value="4" aria-label="Members lost to closures each year"></label>
+   <label><span class="cl">Yearly drainage upkeep<b id="g-maint-v"></b></span><input type="range" id="g-maint" min="0" max="50000" step="1000" value="16000" aria-label="Yearly drainage upkeep"></label>
+  </div>
+  <div class="calc-out" aria-live="polite">
+   <div class="calc-total-l">Yearly cost of poor drainage</div>
+   <div class="calc-total" id="g-total"></div>
+   <div class="calc-sub" id="g-sub"></div>
+   <div class="calc-row"><span>Green fees lost</span><b id="g-r1"></b><div class="calc-bar"><i id="g-r1-bar"></i></div></div><div class="calc-row"><span>Food, drink &amp; pro shop (est. 35% of green fees)</span><b id="g-r2"></b><div class="calc-bar"><i id="g-r2-bar"></i></div></div><div class="calc-row"><span>Membership dues lost</span><b id="g-r3"></b><div class="calc-bar"><i id="g-r3-bar"></i></div></div><div class="calc-row"><span>Drainage upkeep</span><b id="g-r4"></b><div class="calc-bar"><i id="g-r4-bar"></i></div></div>
+   <p class="calc-note">An estimate from the numbers you enter, not a quote. HydroBlox has nothing to clog and nothing to maintain once it is in.</p>
+  </div>
+ </div>
+ <div style="margin-top:24px"><div class="btn-sky-lg" style="cursor:pointer;display:inline-block" onclick="location.href='../contact.html'">Get a course evaluation</div></div>
+</div></section>
 <section class="page-section white ruled"><div class="inner">
  <div class="section-label">The problem</div><h2 class="serif-h2">Every wet day is <em>lost revenue.</em></h2><p class="body-text" style="max-width:680px;margin-top:14px">Gravel-and-pipe drainage needs fall the course doesn&#x27;t have, and fine soil works into the stone until it stops draining. Holes stay closed, carts stay in the barn and the turf suffers.</p></div></section>
 <section class="page-section off ruled"><div class="inner">
@@ -152,5 +175,16 @@ document.querySelectorAll('.faq-item').forEach(function(f){f.addEventListener('c
 (function(){var els=document.querySelectorAll('.reveal');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('v');});return;}var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('v');io.unobserve(x.target);}});},{rootMargin:'0px 0px -8% 0px'});els.forEach(function(e){io.observe(e);});})();
 /*navdrop*/(function(){var nav=document.getElementById('siteNav');if(!nav)return;function closeAll(except){nav.querySelectorAll('.nav-menu>li.open').forEach(function(o){if(o!==except){o.classList.remove('open');var t=o.querySelector('.ndrop');if(t)t.setAttribute('aria-expanded','false');}});}nav.querySelectorAll('.nav-menu>li>.ndrop').forEach(function(d){var li=d.parentNode;d.setAttribute('tabindex','0');d.setAttribute('role','button');d.setAttribute('aria-haspopup','true');d.setAttribute('aria-expanded','false');function toggle(force){var open=(force===undefined)?!li.classList.contains('open'):force;closeAll(li);li.classList.toggle('open',open);d.setAttribute('aria-expanded',open?'true':'false');}d.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();toggle();});d.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle();}else if(e.key==='Escape'){toggle(false);d.blur();}});});document.addEventListener('click',function(e){if(!e.target.closest('.nav-menu'))closeAll(null);});document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll(null);});})();
 </script>
+<script>/*hb-calc-golf*/(function(){function hbMoney(n){n=Math.round(n);var a=Math.abs(n);if(a>=1e6)return '$'+(n/1e6).toFixed(1)+'M';if(a>=1e4)return '$'+Math.round(n/1e3)+'K';return '$'+n.toLocaleString();}
+function hbSet(id,txt){var e=document.getElementById(id);if(e)e.textContent=txt;}
+function hbBars(pre,vals){var t=vals.reduce(function(a,b){return a+b;},0)||1;vals.forEach(function(v,i){hbSet(pre+(i+1),hbMoney(v));var b=document.getElementById(pre+(i+1)+'-bar');if(b)b.style.width=Math.round(v/t*100)+'%';});}
+
+var ids=['g-rounds','g-fee','g-days','g-members','g-memfee','g-attr','g-maint'];
+function val(i){return +document.getElementById(i).value;}
+function upd(){var rounds=val('g-rounds'),fee=val('g-fee'),days=val('g-days'),mem=val('g-members'),memfee=val('g-memfee'),attr=val('g-attr')/100,maint=val('g-maint');
+hbSet('g-rounds-v',rounds.toLocaleString());hbSet('g-fee-v','$'+fee);hbSet('g-days-v',days+' days');hbSet('g-members-v',mem.toLocaleString());hbSet('g-memfee-v','$'+memfee.toLocaleString());hbSet('g-attr-v',Math.round(attr*100)+'%');hbSet('g-maint-v','$'+maint.toLocaleString());
+var lost=Math.round(rounds*days/365),gf=lost*fee,fb=gf*.35,ml=Math.round(mem*attr),md=ml*memfee,tot=gf+fb+md+maint;
+hbSet('g-total',hbMoney(tot));hbSet('g-sub',lost.toLocaleString()+' rounds and '+ml+' members lost to wet days');hbBars('g-r',[gf,fb,md,maint]);}
+ids.forEach(function(i){document.getElementById(i).addEventListener('input',upd);});upd();})();</script>
 </body>
 </html>

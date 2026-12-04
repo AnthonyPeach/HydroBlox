@@ -108,6 +108,32 @@
  </div>
  </div>
 </section>
+<section class="page-section white ruled" id="calculator"><div class="inner">
+ <div class="section-label">Calculator</div><h2 class="serif-h2">What rain-outs <em>cost your complex.</em></h2>
+ <p class="body-text" style="max-width:680px;margin-top:14px">Pick your facility type, then fine-tune the sliders. The total is what rain closures and drainage upkeep cost you in a year.</p>
+ <div class="calc">
+  <div class="calc-in">
+   <div class="calc-presets" role="group" aria-label="Facility type">
+    <button type="button" data-p="multi" class="on">Multi-sport</button><button type="button" data-p="baseball">Baseball / softball</button><button type="button" data-p="soccer">Soccer</button><button type="button" data-p="school">School / municipal</button>
+   </div>
+   <label><span class="cl">Rain closure days per year<b id="s-days-v"></b></span><input type="range" id="s-days" min="5" max="80" step="1" value="35" aria-label="Rain closure days per year"></label>
+   <label><span class="cl">Tournaments or events per year<b id="s-tourn-v"></b></span><input type="range" id="s-tourn" min="0" max="60" step="1" value="12" aria-label="Tournaments or events per year"></label>
+   <label><span class="cl">Revenue per tournament<b id="s-tournrev-v"></b></span><input type="range" id="s-tournrev" min="500" max="20000" step="250" value="4500" aria-label="Revenue per tournament"></label>
+   <label><span class="cl">Field rental rate (per slot)<b id="s-rental-v"></b></span><input type="range" id="s-rental" min="25" max="500" step="5" value="120" aria-label="Field rental rate (per slot)"></label>
+   <label><span class="cl">Rental slots per week<b id="s-slots-v"></b></span><input type="range" id="s-slots" min="2" max="80" step="1" value="18" aria-label="Rental slots per week"></label>
+   <label><span class="cl">Concession revenue per event day<b id="s-conc-v"></b></span><input type="range" id="s-conc" min="0" max="5000" step="50" value="650" aria-label="Concession revenue per event day"></label>
+   <label><span class="cl">Yearly drainage upkeep<b id="s-maint-v"></b></span><input type="range" id="s-maint" min="0" max="50000" step="1000" value="13000" aria-label="Yearly drainage upkeep"></label>
+  </div>
+  <div class="calc-out" aria-live="polite">
+   <div class="calc-total-l">Yearly cost of poor drainage</div>
+   <div class="calc-total" id="s-total"></div>
+   <div class="calc-sub" id="s-sub"></div>
+   <div class="calc-row"><span>Tournament revenue lost</span><b id="s-r1"></b><div class="calc-bar"><i id="s-r1-bar"></i></div></div><div class="calc-row"><span>Field rentals lost</span><b id="s-r2"></b><div class="calc-bar"><i id="s-r2-bar"></i></div></div><div class="calc-row"><span>Concessions lost</span><b id="s-r3"></b><div class="calc-bar"><i id="s-r3-bar"></i></div></div><div class="calc-row"><span>Drainage upkeep</span><b id="s-r4"></b><div class="calc-bar"><i id="s-r4-bar"></i></div></div>
+   <p class="calc-note">An estimate from the numbers you enter, not a quote. HydroBlox has nothing to clog and nothing to maintain once it is in.</p>
+  </div>
+ </div>
+ <div style="margin-top:24px"><div class="btn-sky-lg" style="cursor:pointer;display:inline-block" onclick="location.href='../contact.html'">Get a field assessment</div></div>
+</div></section>
 <section class="page-section off ruled" style="text-align:center"><div class="inner-sm">
  <h2 class="serif-h2" style="font-size:clamp(28px,3.5vw,44px)">Spec it into your <em>next set.</em></h2>
  <p class="body-text" style="max-width:520px;margin:18px auto 26px">Send the site and the problem. We'll get you the data your drawing set needs.</p>
@@ -158,5 +184,19 @@ document.querySelectorAll('.faq-item').forEach(function(f){f.addEventListener('c
 (function(){var els=document.querySelectorAll('.reveal');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('v');});return;}var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('v');io.unobserve(x.target);}});},{rootMargin:'0px 0px -8% 0px'});els.forEach(function(e){io.observe(e);});})();
 /*navdrop*/(function(){var nav=document.getElementById('siteNav');if(!nav)return;function closeAll(except){nav.querySelectorAll('.nav-menu>li.open').forEach(function(o){if(o!==except){o.classList.remove('open');var t=o.querySelector('.ndrop');if(t)t.setAttribute('aria-expanded','false');}});}nav.querySelectorAll('.nav-menu>li>.ndrop').forEach(function(d){var li=d.parentNode;d.setAttribute('tabindex','0');d.setAttribute('role','button');d.setAttribute('aria-haspopup','true');d.setAttribute('aria-expanded','false');function toggle(force){var open=(force===undefined)?!li.classList.contains('open'):force;closeAll(li);li.classList.toggle('open',open);d.setAttribute('aria-expanded',open?'true':'false');}d.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();toggle();});d.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle();}else if(e.key==='Escape'){toggle(false);d.blur();}});});document.addEventListener('click',function(e){if(!e.target.closest('.nav-menu'))closeAll(null);});document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll(null);});})();
 </script>
+<script>/*hb-calc-sports*/(function(){function hbMoney(n){n=Math.round(n);var a=Math.abs(n);if(a>=1e6)return '$'+(n/1e6).toFixed(1)+'M';if(a>=1e4)return '$'+Math.round(n/1e3)+'K';return '$'+n.toLocaleString();}
+function hbSet(id,txt){var e=document.getElementById(id);if(e)e.textContent=txt;}
+function hbBars(pre,vals){var t=vals.reduce(function(a,b){return a+b;},0)||1;vals.forEach(function(v,i){hbSet(pre+(i+1),hbMoney(v));var b=document.getElementById(pre+(i+1)+'-bar');if(b)b.style.width=Math.round(v/t*100)+'%';});}
+
+var P={multi:{'s-days':35,'s-tourn':12,'s-tournrev':4500,'s-rental':120,'s-slots':18,'s-conc':650},baseball:{'s-days':30,'s-tourn':18,'s-tournrev':3500,'s-rental':100,'s-slots':24,'s-conc':500},soccer:{'s-days':40,'s-tourn':8,'s-tournrev':5500,'s-rental':130,'s-slots':14,'s-conc':600},school:{'s-days':25,'s-tourn':4,'s-tournrev':2000,'s-rental':75,'s-slots':10,'s-conc':200}};
+var ids=['s-days','s-tourn','s-tournrev','s-rental','s-slots','s-conc','s-maint'];
+function val(i){return +document.getElementById(i).value;}
+function upd(){var days=val('s-days'),tourn=val('s-tourn'),trev=val('s-tournrev'),rent=val('s-rental'),slots=val('s-slots'),conc=val('s-conc'),maint=val('s-maint');
+hbSet('s-days-v',days+' days');hbSet('s-tourn-v',tourn);hbSet('s-tournrev-v','$'+trev.toLocaleString());hbSet('s-rental-v','$'+rent);hbSet('s-slots-v',slots);hbSet('s-conc-v','$'+conc.toLocaleString());hbSet('s-maint-v','$'+maint.toLocaleString());
+var tc=Math.round(tourn*days/365*1.4),tl=tc*trev,rl=Math.round(days/7*slots),rlv=rl*rent,cd=Math.round(days*.6),cl=cd*conc,tot=tl+rlv+cl+maint;
+hbSet('s-total',hbMoney(tot));hbSet('s-sub',tc+' events, '+rl.toLocaleString()+' rental slots and '+cd+' concession days lost to wet fields');hbBars('s-r',[tl,rlv,cl,maint]);}
+ids.forEach(function(i){document.getElementById(i).addEventListener('input',upd);});
+document.querySelectorAll('.calc-presets button').forEach(function(b){b.addEventListener('click',function(){var p=P[b.dataset.p];Object.keys(p).forEach(function(k){document.getElementById(k).value=p[k];});document.querySelectorAll('.calc-presets button').forEach(function(x){x.classList.toggle('on',x===b);});upd();});});
+upd();})();</script>
 </body>
 </html>
