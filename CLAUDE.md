@@ -38,6 +38,7 @@ NEVER put these on any page (all were scrubbed; keep them out):
 - "Never clogs / never fails / clog-free forever" — use "nothing to clog" (structural fact: no aggregate, no geotextile).
 - "World's most advanced" or any unsubstantiated superlative.
 - Age claim is **18 years**, everywhere. Never 15+, "over fifteen," or "over ten."
+- Reach claim is **"installed worldwide"** (Anthony, 2026-12-04). Keep "nationwide" only where the sentence is about a US fact (Home Depot Pro, NPDES/MS4 rules, US soils/farmland).
 - Do NOT port Hydro Fix solar spacing numbers to HydroBlox without Ed's written sign-off (different entity, different liability).
 
 ## Verified specs (safe to use)
