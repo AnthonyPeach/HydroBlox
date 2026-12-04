@@ -94,8 +94,8 @@
  <div class="section-label">Who We Serve</div>
  <h1>Fewer closure days. <em>Firmer turf.</em></h1><p>Subsurface drainage for fairways, greens, tees and practice areas.</p></div></section>
 <section class="page-section off ruled" id="calculator"><div class="inner">
- <div class="section-label">Calculator</div><h2 class="serif-h2">What wet days <em>cost your course.</em></h2>
- <p class="body-text" style="max-width:680px;margin-top:14px">Move the sliders to match your course. The total is what rain closures and drainage upkeep cost you in a year.</p>
+ <div class="section-label">Calculator</div><h2 class="serif-h2">What HydroBlox can <em>give back.</em></h2>
+ <p class="body-text" style="max-width:680px;margin-top:14px">Move the sliders to match your course. The total is the play, members and upkeep you could get back each year when the course drains after rain.</p>
  <div class="calc">
   <div class="calc-in">
    <label><span class="cl">Rounds per year (capacity)<b id="g-rounds-v"></b></span><input type="range" id="g-rounds" min="5000" max="50000" step="1000" value="18000" aria-label="Rounds per year (capacity)"></label>
@@ -107,11 +107,11 @@
    <label><span class="cl">Yearly drainage upkeep<b id="g-maint-v"></b></span><input type="range" id="g-maint" min="0" max="50000" step="1000" value="16000" aria-label="Yearly drainage upkeep"></label>
   </div>
   <div class="calc-out" aria-live="polite">
-   <div class="calc-total-l">Yearly cost of poor drainage</div>
+   <div class="calc-total-l">Back to you each year with HydroBlox</div>
    <div class="calc-total" id="g-total"></div>
    <div class="calc-sub" id="g-sub"></div>
-   <div class="calc-row"><span>Green fees lost</span><b id="g-r1"></b><div class="calc-bar"><i id="g-r1-bar"></i></div></div><div class="calc-row"><span>Food, drink &amp; pro shop (est. 35% of green fees)</span><b id="g-r2"></b><div class="calc-bar"><i id="g-r2-bar"></i></div></div><div class="calc-row"><span>Membership dues lost</span><b id="g-r3"></b><div class="calc-bar"><i id="g-r3-bar"></i></div></div><div class="calc-row"><span>Drainage upkeep</span><b id="g-r4"></b><div class="calc-bar"><i id="g-r4-bar"></i></div></div>
-   <p class="calc-note">An estimate from the numbers you enter, not a quote. HydroBlox has nothing to clog and nothing to maintain once it is in.</p>
+   <div class="calc-row"><span>Green fees back in play</span><b id="g-r1"></b><div class="calc-bar"><i id="g-r1-bar"></i></div></div><div class="calc-row"><span>Food, drink &amp; pro shop (est. 35% of green fees)</span><b id="g-r2"></b><div class="calc-bar"><i id="g-r2-bar"></i></div></div><div class="calc-row"><span>Membership dues kept</span><b id="g-r3"></b><div class="calc-bar"><i id="g-r3-bar"></i></div></div><div class="calc-row"><span>Drainage upkeep you stop paying</span><b id="g-r4"></b><div class="calc-bar"><i id="g-r4-bar"></i></div></div>
+   <p class="calc-note">An estimate from the numbers you enter. It shows what drier ground can be worth to you, not a price for the work. HydroBlox installs flat, has nothing to clog and nothing to maintain once it is in.</p>
   </div>
  </div>
  <div style="margin-top:24px"><div class="btn-sky-lg" style="cursor:pointer;display:inline-block" onclick="location.href='../contact.html'">Get a course evaluation</div></div>
@@ -184,7 +184,7 @@ function val(i){return +document.getElementById(i).value;}
 function upd(){var rounds=val('g-rounds'),fee=val('g-fee'),days=val('g-days'),mem=val('g-members'),memfee=val('g-memfee'),attr=val('g-attr')/100,maint=val('g-maint');
 hbSet('g-rounds-v',rounds.toLocaleString());hbSet('g-fee-v','$'+fee);hbSet('g-days-v',days+' days');hbSet('g-members-v',mem.toLocaleString());hbSet('g-memfee-v','$'+memfee.toLocaleString());hbSet('g-attr-v',Math.round(attr*100)+'%');hbSet('g-maint-v','$'+maint.toLocaleString());
 var lost=Math.round(rounds*days/365),gf=lost*fee,fb=gf*.35,ml=Math.round(mem*attr),md=ml*memfee,tot=gf+fb+md+maint;
-hbSet('g-total',hbMoney(tot));hbSet('g-sub',lost.toLocaleString()+' rounds and '+ml+' members lost to wet days');hbBars('g-r',[gf,fb,md,maint]);}
+hbSet('g-total',hbMoney(tot));hbSet('g-sub',lost.toLocaleString()+' more rounds played and '+ml+' members kept');hbBars('g-r',[gf,fb,md,maint]);}
 ids.forEach(function(i){document.getElementById(i).addEventListener('input',upd);});upd();})();</script>
 </body>
 </html>

@@ -39,7 +39,8 @@ NEVER put these on any page (all were scrubbed; keep them out):
 - "World's most advanced" or any unsubstantiated superlative.
 - Age claim is **18 years**, everywhere. Never 15+, "over fifteen," or "over ten."
 - Reach claim is **"installed worldwide"** (Anthony, 2026-12-04). Keep "nationwide" only where the sentence is about a US fact (Home Depot Pro, NPDES/MS4 rules, US soils/farmland).
-- Do NOT port Hydro Fix solar spacing numbers to HydroBlox without Ed's written sign-off (different entity, different liability).
+- Solar figures (rows 15 ft apart instead of 25 ft; time on site 260 → 12 days a year) are approved for HydroBlox: Anthony confirmed on 2026-12-04 that they came from Ed. Used in the Solar & Wind calculator.
+- Calculators show what HydroBlox gives back (play, events, output, upkeep). Never put a price or install cost for the job on the site.
 
 ## Verified specs (safe to use)
 40,000 lbs/ft² compression · 14.25 gal/min flow per 40" plank · 0.0% slope · 100% recycled film ·

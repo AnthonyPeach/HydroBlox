@@ -109,8 +109,8 @@
  </div>
 </section>
 <section class="page-section white ruled" id="calculator"><div class="inner">
- <div class="section-label">Calculator</div><h2 class="serif-h2">What rain-outs <em>cost your complex.</em></h2>
- <p class="body-text" style="max-width:680px;margin-top:14px">Pick your facility type, then fine-tune the sliders. The total is what rain closures and drainage upkeep cost you in a year.</p>
+ <div class="section-label">Calculator</div><h2 class="serif-h2">What HydroBlox can <em>give back.</em></h2>
+ <p class="body-text" style="max-width:680px;margin-top:14px">Pick your facility type, then fine-tune the sliders. The total is the events, rentals and upkeep you could get back each year when the fields drain after rain.</p>
  <div class="calc">
   <div class="calc-in">
    <div class="calc-presets" role="group" aria-label="Facility type">
@@ -125,11 +125,11 @@
    <label><span class="cl">Yearly drainage upkeep<b id="s-maint-v"></b></span><input type="range" id="s-maint" min="0" max="50000" step="1000" value="13000" aria-label="Yearly drainage upkeep"></label>
   </div>
   <div class="calc-out" aria-live="polite">
-   <div class="calc-total-l">Yearly cost of poor drainage</div>
+   <div class="calc-total-l">Back to you each year with HydroBlox</div>
    <div class="calc-total" id="s-total"></div>
    <div class="calc-sub" id="s-sub"></div>
-   <div class="calc-row"><span>Tournament revenue lost</span><b id="s-r1"></b><div class="calc-bar"><i id="s-r1-bar"></i></div></div><div class="calc-row"><span>Field rentals lost</span><b id="s-r2"></b><div class="calc-bar"><i id="s-r2-bar"></i></div></div><div class="calc-row"><span>Concessions lost</span><b id="s-r3"></b><div class="calc-bar"><i id="s-r3-bar"></i></div></div><div class="calc-row"><span>Drainage upkeep</span><b id="s-r4"></b><div class="calc-bar"><i id="s-r4-bar"></i></div></div>
-   <p class="calc-note">An estimate from the numbers you enter, not a quote. HydroBlox has nothing to clog and nothing to maintain once it is in.</p>
+   <div class="calc-row"><span>Tournaments and events played</span><b id="s-r1"></b><div class="calc-bar"><i id="s-r1-bar"></i></div></div><div class="calc-row"><span>Field rentals kept</span><b id="s-r2"></b><div class="calc-bar"><i id="s-r2-bar"></i></div></div><div class="calc-row"><span>Concession sales</span><b id="s-r3"></b><div class="calc-bar"><i id="s-r3-bar"></i></div></div><div class="calc-row"><span>Drainage upkeep you stop paying</span><b id="s-r4"></b><div class="calc-bar"><i id="s-r4-bar"></i></div></div>
+   <p class="calc-note">An estimate from the numbers you enter. It shows what drier ground can be worth to you, not a price for the work. HydroBlox installs flat, has nothing to clog and nothing to maintain once it is in.</p>
   </div>
  </div>
  <div style="margin-top:24px"><div class="btn-sky-lg" style="cursor:pointer;display:inline-block" onclick="location.href='../contact.html'">Get a field assessment</div></div>
@@ -194,7 +194,7 @@ function val(i){return +document.getElementById(i).value;}
 function upd(){var days=val('s-days'),tourn=val('s-tourn'),trev=val('s-tournrev'),rent=val('s-rental'),slots=val('s-slots'),conc=val('s-conc'),maint=val('s-maint');
 hbSet('s-days-v',days+' days');hbSet('s-tourn-v',tourn);hbSet('s-tournrev-v','$'+trev.toLocaleString());hbSet('s-rental-v','$'+rent);hbSet('s-slots-v',slots);hbSet('s-conc-v','$'+conc.toLocaleString());hbSet('s-maint-v','$'+maint.toLocaleString());
 var tc=Math.round(tourn*days/365*1.4),tl=tc*trev,rl=Math.round(days/7*slots),rlv=rl*rent,cd=Math.round(days*.6),cl=cd*conc,tot=tl+rlv+cl+maint;
-hbSet('s-total',hbMoney(tot));hbSet('s-sub',tc+' events, '+rl.toLocaleString()+' rental slots and '+cd+' concession days lost to wet fields');hbBars('s-r',[tl,rlv,cl,maint]);}
+hbSet('s-total',hbMoney(tot));hbSet('s-sub',tc+' events, '+rl.toLocaleString()+' rental slots and '+cd+' concession days back on the calendar');hbBars('s-r',[tl,rlv,cl,maint]);}
 ids.forEach(function(i){document.getElementById(i).addEventListener('input',upd);});
 document.querySelectorAll('.calc-presets button').forEach(function(b){b.addEventListener('click',function(){var p=P[b.dataset.p];Object.keys(p).forEach(function(k){document.getElementById(k).value=p[k];});document.querySelectorAll('.calc-presets button').forEach(function(x){x.classList.toggle('on',x===b);});upd();});});
 upd();})();</script>
