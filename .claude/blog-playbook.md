@@ -233,3 +233,7 @@ no `[done]` prefix on the new ones.
   outside this repo, no images (the site is image-free by design; `img/hydroblox-social.jpg`
   is the brand share image (already in /img) — do not create or change images).
 - ❌ Never violate a `../CLAUDE.md` legal claim rule, even if a topic seems to invite it.
+
+
+## Golf posts
+Golf-tagged posts end with the audit CTA ("Is your course draining?" → ../serve/golf-drainage-audit.html) instead of the generic Get in Touch box. Copy it from any existing golf post.
