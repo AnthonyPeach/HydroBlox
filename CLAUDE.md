@@ -49,6 +49,9 @@ index.html  about  sustainability  gallery  blog  where-to-buy  contact
 products/{hydroplanks,stormwater-retention-box,hydronoodles,transition-boxes}
 specs/index + {how-it-works,installation,downloads,roadway-underdrains,railroad,
                slope-stabilization,turf-sports,solar-wind,stormwater-filtering}
+serve/{agriculture,municipalities,residential,industrial-commercial,golf-courses}
+   ("Who We Serve" menu; hand-built from specs/turf-sports.html, not by gen.py. The menu also
+    links Sports Complexes, Roadways, Railways, Solar & Wind to their specs/ pages)
 legal/{privacy-policy,terms}
 css/site.css · _redirects · netlify.toml · robots.txt · sitemap.xml · gen.py
 ```

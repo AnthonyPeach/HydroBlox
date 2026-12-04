@@ -18,6 +18,11 @@
   <url><loc>https://www.hydroblox.com/specs/roadway-underdrains</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.hydroblox.com/specs/railroad</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.hydroblox.com/specs/slope-stabilization</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.hydroblox.com/serve/agriculture</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.hydroblox.com/serve/municipalities</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.hydroblox.com/serve/residential</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.hydroblox.com/serve/industrial-commercial</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.hydroblox.com/serve/golf-courses</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.hydroblox.com/specs/turf-sports</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.hydroblox.com/specs/solar-wind</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.hydroblox.com/specs/stormwater-filtering</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
