@@ -767,3 +767,4 @@ h1 em,h2 em,h3 em,h4 em,.serif-h2 em,.mech-grade em{font-family:var(--serif-ital
 .mob-group[open] summary{color:var(--navy);font-weight:600}
 .mob-group[open] summary::after{transform:rotate(-135deg);margin-bottom:-4px}
 .mob-group a{padding-left:18px;font-size:14.5px}
+.mob-nav .mob-group a:last-child{border-bottom:1px solid var(--border)}
