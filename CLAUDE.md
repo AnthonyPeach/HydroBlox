@@ -9,6 +9,14 @@ This is the consolidated HydroBlox marketing site. It replaces two Wix sites
 - `gen.py` is a Python generator that stamps a consistent SEO `<head>` + shared nav + footer onto pages. Not required at runtime; used when regenerating pages.
 - The homepage was migrated out of a single-file SPA into real, indexable pages. Do not reintroduce SPA/JS view-switching — every page must be a real URL for SEO.
 
+## CRM connection (added 2026-12-04)
+- `js/hb-track.js` (loaded by a `<script>` tag inside every page's `<footer>`): remembers where a visitor first came from
+  (UTM tags, gclid/fbclid, landing page, referring site) and, when the contact or engineering-guide form is sent, also
+  sends the lead to the HydroBlox CRM. The Netlify form still submits, so the email copy keeps coming.
+- Keep that script tag in the footer of every page, including new blog posts (it's part of the verbatim footer).
+- The form token in it is public by design: it can only create leads, and only from www.hydroblox.com / the Netlify site.
+- Google Analytics loads only when `HB_GA_ID` in that file is filled in.
+
 ## Brand system (do not drift)
 - Source of truth: **HydroBlox Brand Guidelines 2026 — Sky Blue** (replaced the teal version on 2026-11-30). Logo = ribbon drop + "Hydro" (Source Serif 4 Bold) + "*Blox*" (Source Serif 4 Italic, Sky Blue; light blue `#7CC7F2` on navy) + byline "MOVING WATER RESPONSIBLY" (tracked Inter caps). Never restyle or recolor it.
 - Logo on the site: `.logo` lockup in `.nav-template.html` / `.footer-template.html` (drop images `img/hydroblox-drop.png`, `img/hydroblox-drop-reverse.png` for dark backgrounds). Favicon/app icon = drop in a navy tile (`img/favicon-32.png`, `img/apple-touch-icon.png`, `img/icon-512.png`). Share image `img/hydroblox-social.jpg`.
