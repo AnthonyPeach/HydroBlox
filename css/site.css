@@ -759,3 +759,11 @@ h1 em,h2 em,h3 em,h4 em,.serif-h2 em,.mech-grade em{font-family:var(--serif-ital
 /* About: Technical Resources section stacks on tablets/phones */
 @media(max-width:900px){.tech-split{grid-template-columns:1fr!important;gap:36px!important}}
 @media(max-width:600px){.tech-panel{padding:0!important;min-height:0!important}}
+
+/* Phone menu: Products opens on tap to show the product list */
+.mob-group summary{list-style:none;display:flex;justify-content:space-between;align-items:center;padding:12px 0;font-size:15px;color:var(--slate);border-bottom:1px solid var(--border);cursor:pointer}
+.mob-group summary::-webkit-details-marker{display:none}
+.mob-group summary::after{content:'';width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:0 6px 4px 0;transition:transform .2s}
+.mob-group[open] summary{color:var(--navy);font-weight:600}
+.mob-group[open] summary::after{transform:rotate(-135deg);margin-bottom:-4px}
+.mob-group a{padding-left:18px;font-size:14.5px}
