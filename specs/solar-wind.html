@@ -134,7 +134,12 @@
  </div>
  <div style="margin-top:24px"><div class="btn-sky-lg" style="cursor:pointer;display:inline-block" onclick="location.href='../contact.html'">Get a site assessment</div></div>
 </div></section>
-<section class="page-section off ruled" style="text-align:center"><div class="inner-sm">
+<section class="page-section off ruled" id="photos"><div class="inner">
+ <div class="section-label">From the field</div><h2 class="serif-h2">HydroBlox <em>in the ground.</em></h2>
+ <div class="ph-grid"><figure class="ph"><a href="../img/photos/a-drainage-line-down-a-solar-row.jpg" class="ph-a" data-cap="A drainage line down a solar row"><img src="../img/photos/sm/a-drainage-line-down-a-solar-row.jpg" alt="A drainage line down a solar row" width="720" height="540" loading="lazy" decoding="async"></a><figcaption>A drainage line down a solar row</figcaption></figure><figure class="ph"><a href="../img/photos/planks-under-the-panels.jpg" class="ph-a" data-cap="Planks under the panels"><img src="../img/photos/sm/planks-under-the-panels.jpg" alt="Planks under the panels" width="720" height="540" loading="lazy" decoding="async"></a><figcaption>Planks under the panels</figcaption></figure><figure class="ph"><a href="../img/photos/a-long-run-between-arrays.jpg" class="ph-a" data-cap="A long run between arrays"><img src="../img/photos/sm/a-long-run-between-arrays.jpg" alt="A long run between arrays" width="720" height="540" loading="lazy" decoding="async"></a><figcaption>A long run between arrays</figcaption></figure><figure class="ph"><a href="../img/photos/drainage-set-in-the-drip-line.jpg" class="ph-a" data-cap="Drainage set in the drip line"><img src="../img/photos/sm/drainage-set-in-the-drip-line.jpg" alt="Drainage set in the drip line" width="540" height="720" loading="lazy" decoding="async"></a><figcaption>Drainage set in the drip line</figcaption></figure><figure class="ph"><a href="../img/photos/rows-drained-on-flat-ground.jpg" class="ph-a" data-cap="Rows drained on flat ground"><img src="../img/photos/sm/rows-drained-on-flat-ground.jpg" alt="Rows drained on flat ground" width="720" height="540" loading="lazy" decoding="async"></a><figcaption>Rows drained on flat ground</figcaption></figure><figure class="ph"><a href="../img/photos/a-drained-solar-site.jpg" class="ph-a" data-cap="A drained solar site"><img src="../img/photos/sm/a-drained-solar-site.jpg" alt="A drained solar site" width="720" height="540" loading="lazy" decoding="async"></a><figcaption>A drained solar site</figcaption></figure></div>
+ <p class="ph-more"><a href="../gallery.html">See more projects in the gallery &rarr;</a></p>
+</div></section>
+<section class="page-section white ruled" style="text-align:center"><div class="inner-sm">
  <h2 class="serif-h2" style="font-size:clamp(28px,3.5vw,44px)">Spec it into your <em>next set.</em></h2>
  <p class="body-text" style="max-width:520px;margin:18px auto 26px">Send the site and the problem. We'll get you the data your drawing set needs.</p>
  <div class="btn-sky-lg" style="cursor:pointer;display:inline-block" onclick="location.href='../contact.html'">Talk to us</div>
@@ -197,5 +202,6 @@ var rev=(k2-k1)*price,lab=(260-12)*labor;
 hbSet('so-c-r1',r1.toLocaleString());hbSet('so-c-r2',r2.toLocaleString());hbSet('so-c-k1',kwh(k1));hbSet('so-c-k2',kwh(k2));
 hbSet('so-total',hbMoney(rev+lab));hbSet('so-sub','+'+(r2-r1).toLocaleString()+' array rows on the same land ('+r1.toLocaleString()+' → '+r2.toLocaleString()+')');hbBars('so-r',[rev,lab]);}
 ['so-acres','so-labor','so-kwh'].forEach(function(i){document.getElementById(i).addEventListener('input',upd);});upd();})();</script>
+<script src="/js/hb-photos.js" defer></script>
 </body>
 </html>
