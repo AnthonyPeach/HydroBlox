@@ -202,9 +202,8 @@ do not invent one.
 ## 6. Deploy (how this site actually ships)
 
 Git-linked: **push to `main` → Netlify auto-deploys** (publish dir = repo root, no build
-command). The automated pipeline commits to a branch, opens a PR, and auto-merges it to
-`main`; the merge triggers the deploy. There is no manual Netlify step and no CLI token.
-Do not run `netlify`, do not touch `netlify.toml`, `_redirects`, or `.netlify/`.
+command). There is no automated blog job anymore (deleted 2026-12-05); posts are added by
+hand and the push to `main` triggers the deploy. Do not run `netlify`, do not touch `netlify.toml`, `_redirects`, or `.netlify/`.
 
 ---
 
@@ -237,3 +236,6 @@ no `[done]` prefix on the new ones.
 
 ## Golf posts
 Golf-tagged posts end with the audit CTA ("Is your course draining?" → ../serve/golf-drainage-audit.html) instead of the generic Get in Touch box. Copy it from any existing golf post.
+
+## Residential posts
+Residential-tagged posts end with the checklist CTA ("Is your yard draining?" → ../serve/home-drainage-checklist.html) instead of the generic Get in Touch box. Copy it from any existing residential post.

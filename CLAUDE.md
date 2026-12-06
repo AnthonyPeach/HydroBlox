@@ -59,19 +59,20 @@ index.html  about  sustainability  gallery  blog  where-to-buy  contact
 products/{hydroplanks,stormwater-retention-box,hydronoodles,transition-boxes}
 specs/index + {how-it-works,installation,downloads,roadway-underdrains,railroad,
                slope-stabilization,turf-sports,solar-wind,stormwater-filtering}
-serve/{agriculture,municipalities,residential,industrial-commercial,golf-courses,golf-drainage-audit}
+serve/{agriculture,municipalities,residential,industrial-commercial,golf-courses,golf-drainage-audit,home-drainage-checklist}
    ("Who We Serve" menu; hand-built from specs/turf-sports.html, not by gen.py. The menu also
     links Sports Complexes, Roadways, Railways, Solar & Wind to their specs/ pages)
    Golf funnel: golf blog posts + Golf Courses page -> calculator -> golf-drainage-audit (Netlify form
    "golf-audit", not in the menus on purpose) -> HydroBlox team. Golf posts end with the audit CTA.
+   Home funnel: residential blog posts + Residential page -> home-drainage-checklist (Netlify form
+   "home-drainage-check", not in menus) -> HydroBlox team. Residential posts end with the checklist CTA.
 legal/{privacy-policy,terms}
 css/site.css · _redirects · netlify.toml · robots.txt · sitemap.xml · gen.py
 ```
 
 ## Blog
-Grok writes the blog posts (Anthony, 2026-12-05). The Claude auto-publish workflow
-(`.github/workflows/blog-autopublish.yml`) is off: disabled in GitHub (do not re-enable). Its schedule lines are still in the file because this
-login can't edit workflow files; it can't run while disabled.
+Grok writes the blog posts (Anthony, 2026-12-05). The old Claude auto-publish workflow was
+deleted (2026-12-05); there is no automated blog job. Don't add one back unless Anthony asks.
 `.claude/blog-playbook.md` and `.claude/blog-topics.md` are still the house rules and topic list.
 
 ## SEO conventions (every page)
