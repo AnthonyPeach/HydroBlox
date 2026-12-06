@@ -69,9 +69,8 @@ css/site.css · _redirects · netlify.toml · robots.txt · sitemap.xml · gen.p
 ```
 
 ## Blog
-Grok writes the blog posts (Anthony, 2026-12-05). The Claude auto-publish workflow
-(`.github/workflows/blog-autopublish.yml`) is off: disabled in GitHub (do not re-enable). Its schedule lines are still in the file because this
-login can't edit workflow files; it can't run while disabled.
+Grok writes the blog posts (Anthony, 2026-12-05). The old Claude auto-publish workflow was
+deleted (2026-12-05); there is no automated blog job. Don't add one back unless Anthony asks.
 `.claude/blog-playbook.md` and `.claude/blog-topics.md` are still the house rules and topic list.
 
 ## SEO conventions (every page)
