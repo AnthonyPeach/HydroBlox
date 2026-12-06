@@ -68,6 +68,12 @@ legal/{privacy-policy,terms}
 css/site.css · _redirects · netlify.toml · robots.txt · sitemap.xml · gen.py
 ```
 
+## Blog
+Grok writes the blog posts (Anthony, 2026-12-05). The Claude auto-publish workflow
+(`.github/workflows/blog-autopublish.yml`) is off: disabled in GitHub (do not re-enable). Its schedule lines are still in the file because this
+login can't edit workflow files; it can't run while disabled.
+`.claude/blog-playbook.md` and `.claude/blog-topics.md` are still the house rules and topic list.
+
 ## SEO conventions (every page)
 Unique title ≤60 chars, unique description ~150-160, canonical to https://www.hydroblox.com/<path>,
 OG + Twitter tags, one intent-matched `<h1>`, JSON-LD (Organization on home, Product on product pages,
