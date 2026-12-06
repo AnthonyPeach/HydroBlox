@@ -236,3 +236,6 @@ no `[done]` prefix on the new ones.
 
 ## Golf posts
 Golf-tagged posts end with the audit CTA ("Is your course draining?" → ../serve/golf-drainage-audit.html) instead of the generic Get in Touch box. Copy it from any existing golf post.
+
+## Residential posts
+Residential-tagged posts end with the checklist CTA ("Is your yard draining?" → ../serve/home-drainage-checklist.html) instead of the generic Get in Touch box. Copy it from any existing residential post.
