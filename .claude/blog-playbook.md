@@ -202,9 +202,8 @@ do not invent one.
 ## 6. Deploy (how this site actually ships)
 
 Git-linked: **push to `main` → Netlify auto-deploys** (publish dir = repo root, no build
-command). The automated pipeline commits to a branch, opens a PR, and auto-merges it to
-`main`; the merge triggers the deploy. There is no manual Netlify step and no CLI token.
-Do not run `netlify`, do not touch `netlify.toml`, `_redirects`, or `.netlify/`.
+command). There is no automated blog job anymore (deleted 2026-12-05); posts are added by
+hand and the push to `main` triggers the deploy. Do not run `netlify`, do not touch `netlify.toml`, `_redirects`, or `.netlify/`.
 
 ---
 
