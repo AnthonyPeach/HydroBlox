@@ -5,7 +5,7 @@ post per `.claude/blog-playbook.md`, then prepends `[done] ` to the line it used
 Refill when fewer than 8 undone remain (see playbook §7). Keep topics on-brand,
 national-generic, legally safe, and deduped against `blog/` and the lines below.
 
-Pickleball and tennis court drainage
+[done] Pickleball and tennis court drainage
 Equestrian arena and paddock drainage
 Cemetery and memorial grounds drainage
 Warehouse and distribution yard drainage
