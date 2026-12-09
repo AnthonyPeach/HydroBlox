@@ -901,3 +901,16 @@ h1 em,h2 em,h3 em,h4 em,.serif-h2 em,.mech-grade em{font-family:var(--serif-ital
 .aud-more a{color:var(--sky)}
 @media(max-width:860px){.aud-grid{grid-template-columns:1fr 1fr}.aud-band{padding:48px 18px}}
 @media(max-width:520px){.aud-grid{grid-template-columns:1fr}}
+
+/* ── Product page details ── */
+.spec-tbl{width:100%;border-collapse:collapse;margin-top:24px;font-size:15px;background:var(--white);border:1px solid var(--border);border-radius:12px;overflow:hidden}
+.spec-tbl th,.spec-tbl td{padding:14px 18px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+.spec-tbl tr:last-child th,.spec-tbl tr:last-child td{border-bottom:none}
+.spec-tbl th{width:34%;font-weight:700;color:var(--navy);background:var(--off)}
+.spec-tbl td{color:var(--slate)}
+.pstep{list-style:none;counter-reset:ps;margin-top:24px;display:flex;flex-direction:column;gap:18px;padding:0}
+.pstep li{counter-increment:ps;position:relative;padding-left:58px;display:flex;flex-direction:column;gap:4px}
+.pstep li::before{content:counter(ps);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:10px;background:var(--sky);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.pstep strong{color:var(--navy);font-size:17px}
+.pstep span{color:var(--slate);font-size:15px;line-height:1.65}
+@media(max-width:600px){.spec-tbl th{width:42%}.spec-tbl th,.spec-tbl td{padding:12px}}
