@@ -40,6 +40,7 @@ NEVER put these on any page (all were scrubbed; keep them out):
 - Age claim is **18 years**, everywhere. Never 15+, "over fifteen," or "over ten."
 - Reach claim is **"installed worldwide"** (Anthony, 2026-12-04). Keep "nationwide" only where the sentence is about a US fact (Home Depot Pro, NPDES/MS4 rules, US soils/farmland).
 - Solar figures (rows 15 ft apart instead of 25 ft; time on site 260 → 12 days a year) are approved for HydroBlox: Anthony confirmed on 2026-12-04 that they came from Ed. Used in the Solar & Wind calculator.
+- The "~65% install-cost savings (Cumberland, MD)" claim was removed 2026-12-09 (Anthony: "remove it for now"); keep it off until Ed confirms it in writing.
 - Calculators show what HydroBlox gives back (play, events, output, upkeep). Never put a price or install cost for the job on the site.
 
 ## Verified specs (safe to use)
