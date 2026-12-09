@@ -914,3 +914,11 @@ h1 em,h2 em,h3 em,h4 em,.serif-h2 em,.mech-grade em{font-family:var(--serif-ital
 .pstep strong{color:var(--navy);font-size:17px}
 .pstep span{color:var(--slate);font-size:15px;line-height:1.65}
 @media(max-width:600px){.spec-tbl th{width:42%}.spec-tbl th,.spec-tbl td{padding:12px}}
+
+/* ── Spec page details ── */
+.spec-tbl--cols thead th{background:var(--navy);color:#fff;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.spec-tbl--cols th[scope=row]{width:auto}
+.tick-list{list-style:none;margin-top:20px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px 28px}
+.tick-list li{position:relative;padding-left:28px;font-size:15px;line-height:1.6;color:var(--slate)}
+.tick-list li::before{content:'';position:absolute;left:0;top:6px;width:14px;height:14px;border-radius:4px;background:var(--sky)}
+@media(max-width:700px){.tick-list{grid-template-columns:1fr}.spec-tbl--cols{font-size:13px}.spec-tbl--cols th,.spec-tbl--cols td{padding:10px 8px}}
