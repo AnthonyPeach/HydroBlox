@@ -100,7 +100,7 @@ def nav(route):
     elif route.startswith('products'): n=n.replace('class="ndrop">Products','class="ndrop active">Products')
     else:
         top=route
-        n=re.sub(rf'href="{re.escape(px)}{top}\.html"', f'href="{px}{top}.html" class="active"', n, count=1)
+        n=re.sub(rf'href="{re.escape(px)}{top}(?:\.html)?"', f'href="{px}{top}" class="active"', n, count=1)
     return n
 
 def footer(route):

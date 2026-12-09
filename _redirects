@@ -22,5 +22,20 @@ https://www.hydrobloxtech.com/*        https://www.hydroblox.com/:splat   301!
 /railroad                /specs/railroad               301
 /news                    /blog                         301
 
+# old Wix pages that had no new home (SEO audit 2026-12-09)
+/yards                    /serve/residential                    301
+/residentialstormwater    /serve/residential                    301
+/retainingwallspavers     /blog/retaining-wall-drainage         301
+/stormwatersystem         /products/stormwater-retention-box    301
+/locations                /where-to-buy                         301
+/copy-of-hydronoodles-1   /products/corners-junctions           301
+/post/from-waste-to-worth-hydroblox-s-game-changing-innovation              /blog/from-landfill-to-lifeline   301
+/post/hydroblox-handles-the-mosts-difficult-to-recycle-plastic              /blog/why-recycled-plastics       301
+/post/waste-360-magazine-recognizes-hydroblox-for-stormwater-recycling-breakthrough   /sustainability   301
+/post/why-you-need-hydroblox                                                /blog/hydroblox-vs-french-drains  301
+/pro                      /specs/                               301
+/filterbox                /specs/stormwater-filtering           301
+/green-roofing            /blog/green-infrastructure            301
+
 # SPA legacy hash routes, if any were indexed
 /index.html              /                             301

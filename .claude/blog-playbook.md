@@ -55,7 +55,7 @@ The canonical reference is [`blog/hydroblox-vs-french-drains.html`](../blog/hydr
   post** (they all match). Do **not** hand-write or "improve" them. Copy, don't compose.
 - All asset/link paths from a post use the `../` prefix (posts live one level deep in
   `/blog`). Sibling blog posts are linked with a bare filename (no `../`), e.g.
-  `href="tee-box-drainage.html"`.
+  `href="tee-box-drainage"`.
 - If existing posts ever gain an analytics/pixel/tracking block in `<head>` or before
   `</body>`, copy it **verbatim** too. (As of now there is none — do not add one.)
 
@@ -100,7 +100,7 @@ The canonical reference is [`blog/hydroblox-vs-french-drains.html`](../blog/hydr
 <body>
 <!-- >>> paste the verbatim <nav class="site-nav"> ... </nav> and <div class="mob-nav"> ... </div> here <<< -->
 <div class="post-header"><div class="post-header-inner">
- <a href="../blog.html" class="post-back">← All articles</a>
+ <a href="../blog" class="post-back">← All articles</a>
  <p class="label">{{CATEGORY}}</p>
  <h1>{{HEADLINE}}</h1>
  <div class="post-meta"><span>{{DISPLAY_DATE}}</span><span>{{N}} min read</span></div>
@@ -115,7 +115,7 @@ The canonical reference is [`blog/hydroblox-vs-french-drains.html`](../blog/hydr
 <div class="post-cta">
  <h3>Have a wet site to solve?</h3>
  <p>Send us the site and the problem. We'll tell you whether HydroBlox is the right fit and get you the data your drawing set needs.</p>
- <div class="btn-sky-lg" style="cursor:pointer;display:inline-block" onclick="location.href='../contact.html'">Get in Touch</div>
+ <div class="btn-sky-lg" style="cursor:pointer;display:inline-block" onclick="location.href='../contact'">Get in Touch</div>
 </div>
 <section class="related-posts"><div class="related-inner"><p class="label">Keep Reading</p><h2>Related <em>articles.</em></h2><div class="blog-grid">{{THREE_RELATED_CARDS}}</div></div></section>
 <!-- >>> paste the verbatim <footer> ... </footer> and the closing <script> ... </script> here <<< -->
@@ -126,7 +126,7 @@ The canonical reference is [`blog/hydroblox-vs-french-drains.html`](../blog/hydr
 - `{{DISPLAY_DATE}}` = today as `Month D, YYYY` (e.g. `September 14, 2026`).
 - `{{N}} min read` = round(words ÷ 200), typically 6–9.
 - Each related card (pick 3, prefer same/adjacent category, real posts that exist):
-  `<a href="{{sibling-slug}}.html" class="blog-card"><div class="blog-card-img">{{EMOJI}}</div><div class="blog-card-body"><p class="blog-card-tag">{{CATEGORY}}</p><h3>{{Their title}}</h3><span class="blog-card-date">{{Their date}}</span></div></a>`
+  `<a href="{{sibling-slug}}" class="blog-card"><div class="blog-card-img">{{EMOJI}}</div><div class="blog-card-body"><p class="blog-card-tag">{{CATEGORY}}</p><h3>{{Their title}}</h3><span class="blog-card-date">{{Their date}}</span></div></a>`
 
 ### 2c. Category → emoji (use one of these; match the topic)
 
@@ -161,7 +161,7 @@ Pick the single best-fit category. Do not invent new category/emoji pairs.
    `<div class="blog-grid reveal" ...>` inside `<div class="mpage" id="page-blog">`
    (newest first). Card format (note the extra `<p>` teaser that index cards have and
    related cards don't):
-   `<a href="blog/{{slug}}.html" class="blog-card"><div class="blog-card-img">{{EMOJI}}</div><div class="blog-card-body"><p class="blog-card-tag">{{CATEGORY}}</p><h3>{{HEADLINE}}</h3><p>{{1-sentence teaser, ~110 chars, may end with …}}</p><span class="blog-card-date">{{DISPLAY_DATE}}</span></div></a>`
+   `<a href="blog/{{slug}}" class="blog-card"><div class="blog-card-img">{{EMOJI}}</div><div class="blog-card-body"><p class="blog-card-tag">{{CATEGORY}}</p><h3>{{HEADLINE}}</h3><p>{{1-sentence teaser, ~110 chars, may end with …}}</p><span class="blog-card-date">{{DISPLAY_DATE}}</span></div></a>`
    Do **not** edit the `<span data-guide-count>` number — it is computed by JavaScript
    from the cards at runtime (see `/*guidecount*/` in blog.html). Touch nothing else on
    this page.

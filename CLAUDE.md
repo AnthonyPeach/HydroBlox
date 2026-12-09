@@ -70,6 +70,11 @@ legal/{privacy-policy,terms}
 css/site.css · _redirects · netlify.toml · robots.txt · sitemap.xml · gen.py
 ```
 
+## Links and addresses (SEO, 2026-12-09)
+- Internal links leave off ".html" (`href="../contact"`, `href="../"` for home, `href="specs/"` for the specs hub) so they match each page's canonical address. Netlify serves the .html file behind it.
+- The specs hub's official address is `/specs/` (with the slash). `sitemap.xml` has a `<lastmod>` per page: update it when a page changes.
+- `_redirects` sends every old Wix URL (both sites) to its closest new page; add any newly found old URL there.
+
 ## Photos
 Real project photos (added 2026-12-06) live in `img/photos/` (full size, 1600px) and `img/photos/sm/` (thumbnails, 720px), with all hidden data (GPS, camera) stripped. Originals: /Volumes/G-RAID/HydroBlox/Images. Each industry page has a "From the field" section (`id="photos"`) of 6 photos above its closing call to action; `gallery.html` shows all 74 with filter buttons. `js/hb-photos.js` is the tap-to-enlarge viewer. Avoid photos where children's faces are visible. The Agriculture folder holds plant-growth trials, not farm fields: swap in real farm photos when Anthony has them.
 

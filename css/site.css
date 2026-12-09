@@ -1,3 +1,7 @@
+/* Stand-in fonts sized to match the web fonts, so text doesn't jump when they load */
+@font-face{font-family:'SS4 Fallback';src:local('Georgia');font-weight:100 900;font-style:normal;size-adjust:80.4%;ascent-override:129%;descent-override:42%;line-gap-override:0%}
+@font-face{font-family:'SS4 Fallback';src:local('Georgia Italic'),local('Georgia');font-weight:100 900;font-style:italic;size-adjust:76.6%;ascent-override:136%;descent-override:44%;line-gap-override:0%}
+@font-face{font-family:'Inter Fallback';src:local('Arial');font-weight:100 900;size-adjust:105.9%;ascent-override:91.6%;descent-override:22.7%;line-gap-override:0%}
 /* ═══════════════════════════════════════════
    TOKENS
 ═══════════════════════════════════════════ */
@@ -15,9 +19,9 @@
   --mint:   #e6f3fc;   /* Ice: hero and section washes */
   --border: #d6e6f3;
   --green:  #059669;
-  --serif:  'Source Serif 4', Georgia, serif;           /* headlines, always upright, Bold */
+  --serif:  'Source Serif 4', 'SS4 Fallback', Georgia, serif;           /* headlines, always upright, Bold */
   --serif-italic: 'Source Serif 4', Georgia, serif;     /* the italic payoff */
-  --sans:   'Inter', system-ui, sans-serif;             /* body, byline */
+  --sans:   'Inter', 'Inter Fallback', system-ui, sans-serif;             /* body, byline */
   --mono:   'JetBrains Mono', ui-monospace, monospace;  /* labels */
 }
 
