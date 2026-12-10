@@ -922,3 +922,17 @@ h1 em,h2 em,h3 em,h4 em,.serif-h2 em,.mech-grade em{font-family:var(--serif-ital
 .tick-list li{position:relative;padding-left:28px;font-size:15px;line-height:1.6;color:var(--slate)}
 .tick-list li::before{content:'';position:absolute;left:0;top:6px;width:14px;height:14px;border-radius:4px;background:var(--sky)}
 @media(max-width:700px){.tick-list{grid-template-columns:1fr}.spec-tbl--cols{font-size:13px}.spec-tbl--cols th,.spec-tbl--cols td{padding:10px 8px}}
+
+/* legal pages (Terms, Privacy) */
+.legal-body{max-width:760px}
+.legal-body .legal-date{font-family:var(--mono,monospace);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#5b6b7a;margin:10px 0 22px}
+.legal-body h3{font-family:var(--serif,serif);font-weight:700;font-size:21px;color:var(--navy);margin:34px 0 10px}
+.legal-body p,.legal-body li{font-size:16px;line-height:1.65;color:#2a3a48}
+.legal-body p{margin:0 0 12px}
+.legal-body ul{margin:0 0 14px;padding-left:22px}
+.legal-body li{margin:0 0 6px}
+.legal-body a{color:var(--sky);text-decoration:underline}
+.legal-table{overflow-x:auto;margin:6px 0 16px}
+.legal-table table{border-collapse:collapse;width:100%;font-size:15px}
+.legal-table th,.legal-table td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid #d6e4ef}
+.legal-table th{background:var(--mint,#E6F3FC);color:var(--navy);font-weight:600}
