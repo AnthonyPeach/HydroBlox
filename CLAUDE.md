@@ -99,3 +99,7 @@ Canonical host is **www**; bare domain 301s to www.
 ## Deploy
 Netlify, publish directory = repo root. `netlify.toml` forces www + sets security headers.
 After first deploy: point hydrobloxtech.com at this site so `_redirects` can 301 it.
+
+## Pre-launch: hidden from Google (17 Dec 2026)
+
+`netlify.toml` sends `X-Robots-Tag: noindex, nofollow` on every page, at Anthony's request, until the site launches. Remove that line on launch day. Leave `robots.txt` allowing crawling, since Google has to fetch a page to see the header.

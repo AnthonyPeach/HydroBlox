@@ -14,3 +14,6 @@
     X-Frame-Options = "SAMEORIGIN"
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+    # PRE-LAUNCH (Anthony, 17 Dec 2026): keep Google from listing this site.
+    # Remove this line on launch day, or the site stays out of search.
+    X-Robots-Tag = "noindex, nofollow"
